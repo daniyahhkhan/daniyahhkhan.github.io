@@ -1,0 +1,4 @@
+# Private planning notes: keep out of the public repository
+CLAUDE.md
+.claude/
+.DS_Store
