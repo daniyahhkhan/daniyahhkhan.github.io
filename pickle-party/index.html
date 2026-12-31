@@ -107,27 +107,19 @@ textarea{width:100%;min-height:96px;padding:16px;background:#12140b;border:1px s
 <section id="show"><h2>A sample run of show</h2><p class="sub">Pretend you own a restaurant. Tell me your pickle and see how your night might go.</p>
 <div class="play"><ol class="steps" id="steps"></ol>
 <div class="stage" id="stage"><h3 id="ttl" tabindex="-1"></h3><p class="set" id="set"></p>
-<div id="rsvp"><label for="q">What’s your pickle?</label><textarea id="q" maxlength="240">My suppliers keep charging more than we agreed</textarea><div class="chips" id="chips"></div></div>
+<div id="rsvp"><label for="q">What’s your pickle?</label><p class="note" id="how" style="margin:-6px 0 12px">Choose from the options below to run the simulation</p><textarea id="q" aria-describedby="how" maxlength="240">My suppliers keep charging more than we agreed</textarea><div class="chips" id="chips"></div></div>
 <div id="talk" aria-live="polite"></div>
 <div class="move"><button class="btn back" id="back">Back</button><button class="btn" id="next">Next</button></div></div></div>
 <p class="note" style="margin-top:18px">The guests and their stories are made up, and the photo in the post is one of mine. What Patty does comes from <a href="https://www.hirepatty.com">hirepatty.com</a>.</p></section>
 
 <style>
-.made{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,90px)}.made ol{margin:0;padding:0;list-style:none}.made li{padding:20px 0;border-top:1px solid var(--line)}.made li b{display:block;font-weight:500;color:var(--pk)}
-@media(max-width:860px){.made{grid-template-columns:minmax(0,1fr)}}
 .end{margin-top:clamp(80px,10vw,150px);padding:clamp(70px,9vw,140px) var(--g) 44px;background:var(--pk);color:#000}.end h2{font-size:clamp(56px,10vw,150px)}.end p{max-width:32em;margin:22px 0 30px;font-size:20px;line-height:1.45}.end .btn{background:#000;color:var(--ink)}.end .btn:hover{background:#26330f}.end small{display:block;margin-top:60px;font-size:14px}.end a:not(.btn){text-decoration-color:#000;font-size:20px;margin-left:22px;overflow-wrap:anywhere}
 @media(max-width:560px){.end a:not(.btn){display:block;margin:20px 0 0}}
 </style>
-<section class="made"><h2>How I built this</h2><ol>
-<li><b>The idea</b>I started with the job post and asked what a great dinner would need to do for Patty.</li>
-<li><b>The page</b>I designed and built it with Claude, from the writing to the code.</li>
-<li><b>The role play</b>This first version matches your pickle to a few common ones. It doesn’t use AI yet.</li>
-<li><b>Next</b>Let Claude read each RSVP, match it to what Patty can do, suggest the best one to demo and draft the follow-up notes for me to edit.</li>
-</ol></section>
 </main>
 <footer class="end"><h2>Luis, what’s your pickle?</h2><p>If it’s finding someone to plan the dinner, host the table and build the tools behind it, I’d love to talk.</p>
 <a class="btn" href="mailto:daniyahhkhann@gmail.com?subject=My%20pickle">Tell me your pickle</a><a href="mailto:daniyahhkhann@gmail.com?subject=My%20pickle">daniyahhkhann@gmail.com</a>
-<small>Made by Daniyah Khan with Claude. This is my idea, not an official Patty event.</small></footer>
+<small>This is my idea, not an official Patty event.</small></footer>
 
 <script>
 {const $=i=>document.getElementById(i);
