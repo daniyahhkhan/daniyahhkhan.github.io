@@ -28,15 +28,16 @@ p{margin:0}img{display:block;max-width:100%}a{color:inherit}
 .hero nav{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:flex-end;gap:clamp(18px,3vw,40px);padding:14px var(--g)}
 .hero nav a{text-decoration:none;padding:10px 0;font-size:16px}.hero nav a:hover{color:var(--leaf)}
 .fade{position:absolute;inset:0;background:linear-gradient(#0000 84%,#000 100%)}
-.line{position:absolute;z-index:3;left:var(--g);bottom:clamp(26px,5vh,52px);max-width:15em;font-size:clamp(19px,1.7vw,25px);line-height:1.35}
+.foot{position:absolute;z-index:3;left:var(--g);right:var(--g);bottom:clamp(20px,3.5vh,40px);display:grid;gap:14px;width:fit-content;margin-inline:auto}
+.line{font-size:clamp(19px,1.7vw,25px);line-height:1.35;text-wrap:balance}@media(min-width:541px){.line{max-width:12.5em}}
 @media(max-width:760px){
 .hero .ph{height:84%}
 .hero .shade{background:linear-gradient(#000 16%,#000000a8 28%,#00000045 58%,#0000004d 74%,#000 100%)}
 .hero h1{font-size:min(36vw,27svh)}.first{top:calc(53% - 1.53em)}.last{top:calc(53% - .73em)}.hero .fade{background:linear-gradient(#0000 66%,#000000d9 85%,#000 96%)}
-.hero nav{justify-content:space-between;gap:12px}.hero nav a{white-space:nowrap}@media(max-width:540px){.hero nav{flex-wrap:wrap;gap:0 12px}.hero nav .pp{order:1;flex-basis:100%}}.line{font-size:20px;max-width:none;right:var(--g)}}
-.day1{position:absolute;z-index:3;right:var(--g);bottom:clamp(26px,5vh,52px);width:min(27em,42vw);display:flex;align-items:center;gap:20px;padding:16px 22px;background:#1B4332;color:#FFF9E9;border:1px solid #4A7C59;border-radius:10px;font-size:18px;font-weight:500;line-height:1.3;text-decoration:none;text-wrap:balance}.day1:hover{background:#2C5E47}
-.day1 svg{flex:none;width:28px;margin-left:auto;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .2s}.day1:hover svg{transform:translateX(5px)}
-@media(max-width:760px){.line{bottom:132px!important}.day1{left:var(--g);width:auto;bottom:30px;font-size:17px;padding:14px 18px}}
+.hero nav{justify-content:space-between;gap:12px}.hero nav a{white-space:nowrap}@media(max-width:540px){.hero nav{flex-wrap:wrap;gap:0 12px}.hero nav .pp{order:1;flex-basis:100%}}.line{font-size:20px}}
+.day1{display:flex;align-items:center;justify-content:center;gap:18px;padding:16px 28px;background:#1B4332;color:#FFF9E9;border:1px solid #4A7C59;border-radius:10px;font-size:clamp(18px,1.3vw,24px);font-weight:500;line-height:1.3;text-decoration:none;text-wrap:balance}.day1:hover{background:#2C5E47}
+.day1 svg{flex:none;width:28px;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .2s}.day1:hover svg{transform:translateX(5px)}
+@media(max-width:760px){.foot{bottom:30px}.day1{font-size:17px;padding:14px 18px}}
 </style>
 <header class="hero" id="top">
 <img class="ph" src="img/hero.jpg" alt="Daniyah mid-marathon in New York, laughing and taking a picture with a green film camera" width="2400" height="1590" fetchpriority="high">
@@ -45,7 +46,7 @@ p{margin:0}img{display:block;max-width:100%}a{color:inherit}
 <img class="ph" src="img/hero-cut.webp" alt="" width="2400" height="1590" fetchpriority="high">
 <div class="fade"></div>
 <nav aria-label="Main"><a href="index.html">Home</a><a href="work/index.html#built">Things I’ve built</a><a class="pp" href="pickle-party/index.html">Pickle Party (An Idea for Patty)</a><a href="work/index.html#career">Career</a><a href="work/index.html#contact">Contact</a></nav>
-<div class="line"><p>I love people, problems, and asking why.</p></div>
-<a class="day1" href="pickle-party/index.html"><span>Hi, I’m Daniyah, and this is the first thing I’d do on day one at Patty</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
+<div class="foot"><p class="line">I love people, problems, and asking why.</p>
+<a class="day1" href="pickle-party/index.html"><span>Hi, I’m Daniyah, and this is the first thing I’d do on day one at Patty</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a></div>
 </header>
 </body></html>
