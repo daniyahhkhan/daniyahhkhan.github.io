@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Daniyah Khan</title>
-<meta name="claude:search" content="Personal portfolio website of Daniyah Khan, a product manager in New York. Opens on a film photo with her name set behind her, then shows three personal projects, a photo carousel, a career timeline, a resume and contact links. Black background, cream lettering and film photography.">
+<meta name="claude:search" content="Personal portfolio website of Daniyah Khan, a product manager in New York. Opens on a film photo with her name set behind her, with a button to her dinner idea for Patty and links to her work, career and contact details. Black background, cream lettering and film photography.">
 <meta name="description" content="Daniyah Khan, product manager in New York. I love people, problems, and asking why.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="fonts.css">
@@ -34,6 +34,9 @@ p{margin:0}img{display:block;max-width:100%}a{color:inherit}
 .hero .shade{background:linear-gradient(#000 16%,#000000a8 28%,#00000045 58%,#0000004d 74%,#000 100%)}
 .hero h1{font-size:min(36vw,27svh)}.first{top:calc(53% - 1.53em)}.last{top:calc(53% - .73em)}.hero .fade{background:linear-gradient(#0000 66%,#000000d9 85%,#000 96%)}
 .hero nav{justify-content:space-between;gap:12px}.hero nav a{white-space:nowrap}@media(max-width:540px){.hero nav{flex-wrap:wrap;gap:0 12px}.hero nav .pp{order:1;flex-basis:100%}}.line{font-size:20px;max-width:none;right:var(--g)}}
+.day1{position:absolute;z-index:3;right:var(--g);bottom:clamp(26px,5vh,52px);width:min(27em,42vw);display:flex;align-items:center;gap:20px;padding:16px 22px;background:#1B4332;color:#FFF9E9;border:1px solid #4A7C59;border-radius:10px;font-size:18px;font-weight:500;line-height:1.3;text-decoration:none;text-wrap:balance}.day1:hover{background:#2C5E47}
+.day1 svg{flex:none;width:28px;margin-left:auto;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .2s}.day1:hover svg{transform:translateX(5px)}
+@media(max-width:760px){.line{bottom:132px!important}.day1{left:var(--g);width:auto;bottom:30px;font-size:17px;padding:14px 18px}}
 </style>
 <header class="hero" id="top">
 <img class="ph" src="img/hero.jpg" alt="Daniyah mid-marathon in New York, laughing and taking a picture with a green film camera" width="2400" height="1590" fetchpriority="high">
@@ -41,116 +44,8 @@ p{margin:0}img{display:block;max-width:100%}a{color:inherit}
 <h1 aria-label="Daniyah Khan"><span class="first" aria-hidden="true">Daniyah</span><span class="last" aria-hidden="true">Khan</span></h1>
 <img class="ph" src="img/hero-cut.webp" alt="" width="2400" height="1590" fetchpriority="high">
 <div class="fade"></div>
-<nav aria-label="Main"><a href="#built">Things I’ve built</a><a class="pp" href="pickle-party/index.html">Pickle Party (An Idea for Patty)</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
-<p class="line">I love people, problems, and asking why.</p>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="work/index.html#built">Things I’ve built</a><a class="pp" href="pickle-party/index.html">Pickle Party (An Idea for Patty)</a><a href="work/index.html#career">Career</a><a href="work/index.html#contact">Contact</a></nav>
+<div class="line"><p>I love people, problems, and asking why.</p></div>
+<a class="day1" href="pickle-party/index.html"><span>Hi, I’m Daniyah, and this is the first thing I’d do on day one at Patty</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
 </header>
-
-<style>
-.built{padding-top:clamp(84px,11vw,170px)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,44px);margin-top:clamp(32px,4vw,60px)}
-.cards img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.cards h3{font-size:clamp(32px,3.1vw,46px);line-height:1.02;margin:22px 0 14px;font-weight:500;font-variation-settings:"opsz" 50}
-.cards b{display:block;font-weight:500;color:var(--leaf);margin-top:18px}
-.cards p{max-width:34em}
-@media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr);gap:60px}.cards h3{font-size:42px}}
-.cards a{text-decoration-color:var(--olive);text-underline-offset:4px}
-.feed{display:block;position:relative;overflow:hidden;aspect-ratio:4/5;background:#fff}
-.feed iframe{position:absolute;left:0;top:0;width:264px;height:330px;border:0;transform-origin:0 0;pointer-events:none}
-.reel{margin-top:clamp(70px,8vw,130px)}
-.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--g) 14px;scroll-padding-inline:var(--g);scrollbar-width:none}.strip::-webkit-scrollbar{display:none}
-.strip img{flex:none;height:clamp(260px,34vw,500px);width:auto;max-width:none;scroll-snap-align:start}
-@media(max-width:600px){.strip img{height:auto;width:82vw;aspect-ratio:4/5;object-fit:cover}}
-.turn{display:flex;gap:10px;justify-content:flex-end;margin-top:12px}
-.turn button{width:52px;height:52px;background:none;border:1px solid var(--olive);color:var(--ink);cursor:pointer;display:grid;place-items:center}.turn button:hover{background:var(--ink);color:#000}.turn svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.6}
-</style>
-<main>
-<section class="built wrap" id="built">
-<h2>Things I’ve built</h2>
-<div class="cards">
-<article><img src="img/rooftop.jpg" alt="DC Desi book club on a rooftop, with the welcome sign held up in front" loading="lazy">
-<b>DC Desi</b><h3>3 people to 600+ in 12 weeks</h3>
-<p>Before I started DC Desi, I did my research. South Asians in DC were craving community, and they wanted it to be fun: regular hangouts with the same group of people. So I started a club with three people. One of our TikToks went viral, and twelve weeks in, we had more than 600 members. Along the way I coordinated the venues and pitched companies to collaborate with us.</p></article>
-<article><img src="img/cafe.jpg" alt="A table of pastries under a handwritten Daniyah’s Cafe menu" loading="lazy">
-<b>Love for hosting</b><h3>200+ baked goods, 45 RSVPs, one pop-up cafe</h3>
-<p>Once a year, I turn my baking into a pop-up cafe. I know who’s nut-free and who can’t have dairy, and there’s always something for them. If you’re new, I’ll introduce you to someone you have something in common with. I want people to feel at home, and they keep coming back: the cafe is three years in, and it’s been joined by weekly Taco Tuesdays and monthly chai nights.</p></article>
-<article><a class="feed" href="https://www.instagram.com/daniyahkvisuals/" target="_blank" rel="noopener" aria-label="Open daniyahkvisuals on Instagram"><img src="img/instagram.jpg" alt="The latest posts on the daniyahkvisuals Instagram feed" loading="lazy"></a>
-<b>daniyahkvisuals</b><h3>A photography business at 16, a storytelling brand today</h3>
-<p>I started a photography business when I was 16. Since then, daniyahkvisuals has grown into a storytelling brand. <a href="https://www.instagram.com/daniyahkvisuals/" target="_blank" rel="noopener">See the latest on Instagram</a>.</p></article>
-</div>
-</section>
-<section class="reel" aria-label="Photos">
-<div class="strip" id="strip" tabindex="0" role="region" aria-label="Photo carousel, scrolls sideways">
-<img src="img/s1.jpg" alt="Friends at a barrier holding signs that cheer Daniyah on" width="1100" height="729" loading="lazy">
-<img src="img/host.jpg" alt="Woman in an olive dress tossing a big salad under a ceiling of balloons" width="933" height="1400" loading="lazy">
-<img src="img/g1.jpg" alt="Book club members talking in a lounge" width="1100" height="733" loading="lazy">
-<img src="img/g2.jpg" alt="Garden dinner table with candles and flowers" width="933" height="1400" loading="lazy">
-<img src="img/g3.jpg" alt="Friends at the finish with a sign reading Hot girls run marathons" width="1100" height="729" loading="lazy">
-<img src="img/s2.jpg" alt="A counter covered in cookies, toasts and pizza" width="1100" height="729" loading="lazy">
-<img src="img/runner.jpg" alt="Daniyah in her race bib before the marathon" width="927" height="1400" loading="lazy">
-<img src="img/s3.jpg" alt="A hand holding a paper cup with DC Desi and a flower drawn on it" width="1100" height="733" loading="lazy">
-<img src="img/g5.jpg" alt="Guests at the cafe holding cards under blue balloons" width="933" height="1400" loading="lazy">
-<img src="img/s5.jpg" alt="Marathon medal resting on a race bib" width="1100" height="729" loading="lazy">
-<img src="img/s4.jpg" alt="A long candlelit table set on the grass" width="933" height="1400" loading="lazy">
-<img src="img/g8.jpg" alt="DC Desi members on a park walk with coffee" width="1100" height="733" loading="lazy">
-<img src="img/g4.jpg" alt="A signed book wishing Daniyah luck in creating an amazing community" width="933" height="1400" loading="lazy">
-<img src="img/s7.jpg" alt="A birthday cake with candles in a crowded kitchen" width="1100" height="729" loading="lazy">
-<img src="img/g6.jpg" alt="Runner in black on a New York street" width="1100" height="729" loading="lazy">
-<img src="img/g9.jpg" alt="Rows of toasts and cookies at the cafe" width="933" height="1400" loading="lazy">
-<img src="img/s8.jpg" alt="A sprinkle-covered cake with DC Desi written on it" width="1100" height="733" loading="lazy">
-<img src="img/s9.jpg" alt="Runners passing the halfway marker" width="1100" height="729" loading="lazy">
-</div>
-<div class="wrap turn"><button id="prev" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button id="next" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
-</section>
-
-<style>
-.career{position:relative;margin-top:clamp(70px,8vw,130px);border-top:1px solid #3b382f;padding-bottom:clamp(70px,9vw,130px)}
-.career .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(30px,6vw,100px);align-items:start}
-.me{display:inline-grid;justify-items:start;gap:16px;margin-top:clamp(46px,5.4vw,84px);text-underline-offset:5px;text-decoration-color:var(--olive)}.me img{width:clamp(170px,18vw,260px);height:auto;border-radius:50%;border:2px solid var(--olive)}.me:hover img{border-color:var(--ink)}
-.career h2{margin-top:clamp(40px,5vw,76px)}
-.tl{list-style:none;margin:clamp(30px,4vw,54px) 0 0;padding:0 0 0 30px;border-left:1px solid var(--olive)}
-.tl li{position:relative;padding-bottom:36px}.tl li:last-child{padding-bottom:4px}
-.tl li::before{content:"";position:absolute;left:-35.5px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--leaf)}
-.tl time,.tl .t{color:var(--dim);font-size:15px}.tl h3{font-size:35px;margin:4px 0 8px;font-weight:500;font-variation-settings:"opsz" 36;letter-spacing:.01em}
-.btn{display:inline-flex;align-items:center;min-height:50px;margin-top:40px;padding:0 26px;background:var(--ink);color:#000;border:0;font:500 17px Hanken,Arial,sans-serif;text-decoration:none;cursor:pointer}.btn:hover{background:var(--leaf)}
-@media(max-width:760px){.career .wrap{grid-template-columns:minmax(0,1fr);gap:0}.me{grid-template-columns:auto 1fr;align-items:center}.me img{width:136px}}
-.end{border-top:1px solid #3b382f;padding-block:clamp(60px,8vw,120px) 34px}
-.end .to{display:flex;flex-wrap:wrap;gap:14px 44px;margin-top:30px;font-size:clamp(19px,2vw,25px)}.end .to a{padding:8px 0;text-decoration-color:var(--olive);text-underline-offset:6px;overflow-wrap:anywhere}
-.end small{display:block;margin-top:clamp(60px,8vw,110px);font-size:14px;color:var(--dim)}
-dialog{border:0;padding:0;background:#161510;color:var(--ink);width:min(900px,94vw);max-height:92vh}dialog::backdrop{background:#000000d9}
-dialog .bar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:#161510}dialog button{min-height:44px;padding:0 16px;background:none;color:inherit;border:1px solid var(--olive);font:inherit;cursor:pointer}dialog img{width:100%}
-</style>
-<section class="career" id="career"><div class="wrap">
-<a class="me" href="https://www.linkedin.com/in/daniyahkhan/" target="_blank" rel="noopener"><img src="img/headshot.jpg" alt="" width="643" height="643"><span>Connect with me on LinkedIn</span></a>
-<div><h2>Career</h2>
-<ol class="tl">
-<li><span class="t">Aug 2024 – Present, New York</span><h3>Capital One</h3><p>Product Manager. Advertising technology and servicing strategy.</p></li>
-<li><span class="t">Feb 2024 – Aug 2024, London</span><h3>GEEIQ</h3><p>Account Executive. Helped global and luxury brands grow in gaming.</p></li>
-<li><span class="t">Jun 2023 – Jan 2024, Atlanta</span><h3>Boston Consulting Group</h3><p>Business Analyst, Tech, Media and Telecom. Built dashboards and used data to improve an internal platform.</p></li>
-<li><span class="t">Education, Chapel Hill</span><h3>UNC Kenan-Flagler Business School</h3><p>BS in Business Administration, with minors in advertising and public relations, and food studies, and a fashion certificate.</p></li>
-</ol>
-<a class="btn" id="resume" href="Daniyah_Khan_Resume.pdf" download>Download my resume</a></div>
-</div></section>
-</main>
-
-<footer class="end wrap" id="contact"><h2>Say hi</h2>
-<div class="to"><a href="mailto:daniyahhkhann@gmail.com">daniyahhkhann@gmail.com</a><a href="https://www.linkedin.com/in/daniyahkhan/">LinkedIn</a></div>
-<small>Built by me with Claude.</small></footer>
-
-<dialog id="viewer" aria-label="Resume"><div class="bar"><span>Resume</span><button id="shut">Close</button></div>
-<img src="img/resume-1.jpg" alt="Daniyah Khan’s resume" loading="lazy"></dialog>
-<script>
-{const $=i=>document.getElementById(i);
-const strip=$('strip'),go=d=>{const x=[...strip.children].map(i=>i.offsetLeft-strip.firstElementChild.offsetLeft),n=strip.scrollLeft,end=n+strip.clientWidth>=strip.scrollWidth-4;
-const t=d>0?(end?0:x.find(v=>v>n+4)??0):(n<4?strip.scrollWidth:x.filter(v=>v<n-4).pop()??0);strip.scrollTo({left:t,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
-$('next').onclick=()=>go(1);$('prev').onclick=()=>go(-1);
-strip.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();go(d)}});
-// Live Instagram feed on a normal website. Claude's preview blocks other sites, so there the saved picture stays.
-const feed=document.querySelector('.feed');if(!window.claude&&!/claude/.test(location.hostname)){const f=document.createElement('iframe');f.src='https://www.instagram.com/daniyahkvisuals/embed/';f.title='Latest posts from daniyahkvisuals';f.tabIndex=-1;f.scrolling='no';f.style.opacity=0;f.onload=()=>{f.style.opacity=1};feed.append(f);
-const fit=new ResizeObserver(()=>{f.style.transform=`scale(${feed.clientWidth/264})`});fit.observe(feed)}
-$('shut').onclick=()=>$('viewer').close();
-// Inside Claude, plain downloads are blocked, so save through Claude or show the pages. On any other host the link just downloads.
-let dl=null;if(window.claude?.use)claude.use('downloads').then(d=>dl=d).catch(()=>{});
-$('resume').addEventListener('click',async e=>{if(!window.claude?.use)return;e.preventDefault();
-try{if(!dl)throw 0;const r=await fetch('Daniyah_Khan_Resume.pdf');if(!r.ok)throw 0;await dl.save({filename:'Daniyah_Khan_Resume.pdf',data:await r.blob()})}catch{$('viewer').showModal()}});}
-</script>
 </body></html>
