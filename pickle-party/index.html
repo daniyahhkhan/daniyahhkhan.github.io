@@ -25,15 +25,16 @@ section{padding:clamp(70px,9vw,140px) var(--g) 0;max-width:1440px;margin:auto}.s
 </defs></svg>
 
 <style>
-.hero{position:relative;height:100svh;min-height:600px;max-height:1000px;max-width:none;padding:0;overflow:hidden;background:radial-gradient(ellipse 46% 52% at 50% 62%,#33441277,#0000)}
-.hero h1{position:absolute;inset:0;font-weight:500;font-size:min(23vw,43svh);line-height:.8;letter-spacing:-.03em}
-.hero h1 span{position:absolute}.l{left:var(--g);top:15%}.r{right:var(--g);top:49%}
-.jar{position:absolute;left:50%;bottom:15%;height:60%;transform:translateX(-50%)}
+.hero{--fs:min(25vw,45svh,450px);--top:calc(50% - var(--fs)*.8);--in:max(var(--g),calc(50vw - var(--fs)*1.8));position:relative;height:100svh;min-height:600px;max-height:1000px;max-width:none;padding:0;overflow:hidden;background:radial-gradient(ellipse 46% 52% at 50% 62%,#33441277,#0000)}
+.hero h1{position:absolute;inset:0;font-weight:500;font-size:var(--fs);line-height:.8;letter-spacing:-.03em}
+.hero h1 span{position:absolute}.l{left:var(--in);top:var(--top)}.r{right:var(--in);top:calc(var(--top) + var(--fs)*.775)}
+.jar{position:absolute;left:calc(50% + var(--fs)*.055);top:calc(var(--top) + var(--fs)*.483);height:calc(var(--fs)*1.11);transform:translateX(-50%)}
 .hero nav{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:flex-end;gap:clamp(18px,3vw,40px);padding:14px var(--g)}
 .hero nav a{text-decoration:none;padding:10px 0;font-size:16px}.hero nav a:hover{color:#B5B172}
 .lede{position:absolute;z-index:2;left:var(--g);right:var(--g);bottom:clamp(30px,5.5vh,56px);text-align:center;text-wrap:balance;font-size:clamp(19px,1.7vw,25px);line-height:1.35}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;background:var(--pk);color:#000;border:0;font:500 17px Hanken,Arial,sans-serif;text-decoration:none;cursor:pointer}.btn:hover{background:var(--ink)}
-@media(max-width:760px){.hero h1{font-size:min(35vw,24svh)}.hero nav{justify-content:space-between;gap:12px}.hero nav a{white-space:nowrap}@media(max-width:540px){.hero nav{flex-wrap:wrap;gap:0 12px}.hero nav .pp{order:1;flex-basis:100%}}.l{top:max(13%,122px)}.r{top:calc(max(13%,122px) + .8em)}.jar{height:50%;bottom:15%}.lede{bottom:44px}}
+@media(max-width:760px){.hero nav{justify-content:space-between;gap:12px}.hero nav a{white-space:nowrap}@media(max-width:540px){.hero nav{flex-wrap:wrap;gap:0 12px}.hero nav .pp{order:1;flex-basis:100%}}.lede{bottom:44px}}
+@media(max-width:760px),(max-aspect-ratio:1/1){.hero{--fs:min(35vw,24svh);--top:max(13%,122px);--in:var(--g);--jar:min(92vw,calc(85% - var(--top) - var(--fs)*1.55))}.r{top:calc(var(--top) + var(--fs)*.8)}.jar{left:50%;height:var(--jar);top:calc(var(--top) + var(--fs)*1.5 - var(--jar)*.073)}}
 </style>
 <header class="hero">
 <nav aria-label="Main"><a href="../index.html#built">Things I’ve built</a><a class="pp" href="index.html" aria-current="page">Pickle Party (An Idea for Patty)</a><a href="../index.html#career">Career</a><a href="../index.html#contact">Contact</a></nav>
