@@ -62,9 +62,9 @@ section{padding:clamp(70px,9vw,140px) var(--g) 0;max-width:1440px;margin:auto}.s
 </style>
 <main>
 <section class="idea" id="idea"><div><h2>The idea</h2>
-<p class="big">A small dinner where restaurant owners see Patty fix a real problem. Every guest sends us one pickle: something they’re stuck on. We talk through them over dinner and solve one live at the table.</p></div>
+<p class="big">A small dinner where restaurant owners see how Patty fixes a real problem. Every guest sends us one pickle: something they’re stuck on. We talk through them over dinner and show how Patty handles one, live at the table.</p></div>
 <dl class="facts">
-<div><dt>Who’s invited</dt><dd>Six New York owners and GMs who aren’t using Patty yet, from a single spot to a small group of restaurants.</dd></div>
+<div><dt>Who’s invited</dt><dd>Six New York owners and operators who aren’t using Patty yet, mostly from growing groups with two or more locations.</dd></div>
 <div><dt>Before the dinner</dt><dd>We collect a pickle with every RSVP, work out how Patty can help with each one, and choose one to demo.</dd></div>
 <div><dt>Where</dt><dd>At a restaurant that co-hosts with us, ideally one that already uses Patty and can say what changed.</dd></div>
 <div><dt>The feeling</dt><dd>A good dinner with useful answers. No slides, no pitch deck.</dd></div>
@@ -82,7 +82,7 @@ section{padding:clamp(70px,9vw,140px) var(--g) 0;max-width:1440px;margin:auto}.s
 <li><time>Before</time><h3>Collect the pickles</h3><p>Every guest sends one with their RSVP. We prepare an answer for each and choose the one to demo.</p></li>
 <li><time>7:00</time><h3>Arrive</h3><p>Drinks, pickles to snack on, and time to meet the Patty team and the other guests.</p></li>
 <li><time>7:20</time><h3>Dinner and pickles</h3><p>We go around the table. Each guest shares their pickle, and we talk through how Patty can help.</p></li>
-<li><time>8:00</time><h3>The demo</h3><p>We take the pickle we chose and fix it live with Patty. About 15 minutes, with plenty of questions.</p></li>
+<li><time>8:00</time><h3>The demo</h3><p>We take the pickle we chose and show how Patty fixes it, live. About 15 minutes, with plenty of questions.</p></li>
 <li><time>8:15</time><h3>Dessert</h3><p>Guests ask anything they like, and we find a time for a call before they leave.</p></li>
 <li><time>After</time><h3>The film photos</h3><p>I shoot the night on film, and the photos become a social campaign about the people behind New York’s restaurants. What guests share about their pickles stays at the table.</p></li>
 </ol></section>
@@ -133,20 +133,20 @@ textarea{width:100%;min-height:96px;padding:16px;background:#12140b;border:1px s
 const K=[
 {w:['invoice','supplier','vendor','bill','overcharg','charg','contract','distributor','produce','price'],
  hi:'Same here. I found out about a price increase from my own invoice.',
- p:'Patty can fix this. It checks every invoice against what was delivered and the price you agreed to.',d:['Here’s an invoice, the delivery and the agreed prices, side by side. Patty flags the lines that don’t match.','So I’d know before I pay?','Exactly. You’d see it when the invoice comes in, not at the end of the month.'],
- b:'Send me three recent invoices and I’ll have them ready.',o:'your own invoices'},
+ p:'Patty can fix this. She checks every invoice against what was delivered and the price in your contract.',d:['Here’s an invoice Patty checked. They billed six cases of mozzarella and delivered four, and the olive oil is above the contract price.','So then I have to chase the credit?','She’s already drafted the request. You look it over and send it.'],
+ b:'Bring three recent invoices and we’ll go through what she’d check.',o:'your own invoices'},
 {w:['order','waste','throw','inventory','stock','gut','spoil','prep','run out','ran out','sell out','sold out','86','batch','bake'],
  hi:'I do that too. Then Monday’s trash tells me I got it wrong.',
- p:'Patty can fix this. It builds the day’s order and plans prep from what you’re likely to sell.',d:['Here’s tomorrow’s order. Patty built it from the sales forecast and how much stock you like to keep.','Can I change it if I know something it doesn’t?','Tell me what you’d change, and let’s look at it together. That’s the part I want your opinion on.'],
- b:'Send me last week’s orders and I’ll have them ready.',o:'your own orders'},
+ p:'Patty can fix this. She forecasts what you’ll sell, then builds your prep list and your order from it.',d:['Here’s Friday’s order. Patty built it from the forecast, what’s on the shelf and the pars. The chicken is down because it’s been selling slower.','Does it just go out on its own?','No. Nothing goes to the supplier until a manager says go.'],
+ b:'Bring last week’s orders and we’ll go through what she’d change.',o:'your own orders'},
 {w:['staff','labor','labour','schedul','shift','tuesday','friday','overtime','server','hours'],
  hi:'My Tuesdays are a ghost town, and I’m still paying for a full floor.',
- p:'Patty can fix this. It plans staffing around the sales you’re expecting and reports your labor.',d:['Here’s a week of shifts next to expected sales. You can see which night has too many people on.','That’s my Tuesday, right there.','So that’s where we’d start.'],
- b:'Send me last week’s schedule and I’ll have it ready.',o:'your own schedule'},
+ p:'Patty can fix this. She builds each week’s schedule from your sales forecast and your own rules.',d:['Here’s next week. Tuesday lunch looks slow, so she’s taken one person off. Friday is up, so she’s added one.','What if two of my people can’t work together?','Tell her in plain English and she’ll keep them apart. You still approve the week before anyone sees it.'],
+ b:'Bring last week’s schedule and we’ll go through what she’d change.',o:'your own schedule'},
 {w:['margin','profit','money','cost','cash','losing','expensive','number','spreadsheet','report','data','software','track'],
  hi:'We’re packed every night, and I still can’t tell you where it goes.',
- p:'Patty can fix this. It reports your food cost and labor, so you can see what’s changing.',d:['Here’s food cost and labor in one place. This is the week food cost jumped.','I’d usually find that out a month later.','Now you can do something about it while it still matters.'],
- b:'Send me last month’s numbers, however messy, and I’ll have them ready.',o:'your own numbers'}];
+ p:'Patty can fix this. She compares what your food should have cost with what it did cost, and shows you why.',d:['This location is six points over. Most of it is chicken: the kitchen used more than the recipes call for, and the case price went up.','I’d usually find that out when the P&L comes in.','This way you know the same week, while you can still talk to the kitchen and call the rep.'],
+ b:'Bring last month’s numbers, however messy, and we’ll go through where to look first.',o:'your own numbers'}];
 const X={hi:'Oh no. I’ve been through that one.',p:null};
 const T=[['RSVP','Before the dinner','Send us your pickle so we can come prepared.'],['Arrive','7:00','You walk in. There’s a drink in your hand and a plate of pickles going around.'],['Your turn','7:20','Food’s on the table. It’s your turn to share.'],['The demo','8:00',''],['Dessert','8:15','Plates are cleared, and there’s coffee on the way.'],['Next morning','The next day','A note lands in your inbox. Later that week, your film photo goes up.']];
 let i=0,k=K[0],q=$('q').value;
@@ -156,10 +156,10 @@ function show(n,f){i=n;q=$('q').value.trim()||'My suppliers keep charging more t
 [...$('steps').children].forEach((l,x)=>x===i?l.firstChild.setAttribute('aria-current','step'):l.firstChild.removeAttribute('aria-current'));
 $('ttl').textContent=T[i][0]==='RSVP'?'You’re invited':T[i][0];$('set').textContent=T[i][1]+(T[i][2]?'. '+T[i][2]:'.');$('rsvp').hidden=i!==0;$('talk').replaceChildren();
 if(i===1){say('Daniyah','You made it! I read your RSVP, and I’ve been thinking about your pickle all week.');say('You','So you can fix it?');say('Daniyah',k.p?'Yes. We chose yours for tonight’s demo, so you’ll see it for yourself. Come meet everyone first. But hold still, I’m getting your photo on film.':'Not that one, and I’d rather tell you now. But there’s plenty Patty can take off your plate while you deal with it. Now hold still, I’m getting your photo on film.')}
-if(i===2){say('You',mine+'.');say('Rosa',k.hi);say('Daniyah',k.p||'Patty can’t fix that one for you. What it can do is keep ordering, prep and invoices moving while you’re short a person.');say('You',k.p?'How does that work with what I already use?':'Honestly, that would help right now.');say('Daniyah',k.p?'It reads your sales system, so let’s start there. I’ll show you after we eat.':'Then let’s look at it in the demo. We’re using Rosa’s supplier invoices tonight.')}
+if(i===2){say('You',mine+'.');say('Rosa',k.hi);say('Daniyah',k.p||'Patty can’t fix that one for you. What she can do is keep ordering, prep and invoices moving while you’re short a person.');say('You',k.p?'Do I have to switch from what I use now?':'Honestly, that would help right now.');say('Daniyah',k.p?'No. She connects to your POS, your invoice inbox and your scheduler, and you keep them. I’ll show you after we eat.':'Then let’s look at it in the demo. We’re using Rosa’s supplier invoices tonight.')}
 if(i===3){const e=k.p?k:K[0];$('set').textContent=k.p?'8:00. We chose your pickle, so this one’s for you.':'8:00. Tonight we’re fixing Rosa’s pickle: suppliers who charge more than they agreed.';const w=k.p?'You':'Rosa';say('Daniyah',e.d[0]);say(w,e.d[1]);say('Daniyah',e.d[2])}
 if(i===4){say('Daniyah','What did you think?');say('You',k.p?'I want to see it with my own restaurant.':'I could use the invoice part right away.');say('Daniyah','Let’s do it this week. Is Thursday at 3:00 good, before dinner service?');say('You','Thursday works.')}
-if(i===5){const d=document.createElement('div');d.className='paper';const f=k.p?k:K[0];['Hi there,',k.p?`Last night you told us: “${mine}.” ${k.p}`:`Last night you told us: “${mine}.” Patty can’t fix that one, but it can take work off your plate while you do. Let’s start with invoices.`,`You saw it at the table. Now let’s run it on ${f.o}. We’re on for Thursday at 3:00, for 20 minutes. ${f.b}`,'P.S. Your film photo came out great. Okay if we post it? Just the photo, and your pickle stays between us.','Daniyah'].forEach(t=>{const p=document.createElement('p');p.textContent=t;d.append(p)});const w=document.createElement('div');w.className='pair';const o=document.createElement('figure');o.className='post';o.innerHTML='<img src="img/film.jpg" alt="Film photo of a counter covered in food" width="1100" height="729"><figcaption><b>Pickle Party, on film</b><p>The people behind New York’s restaurants, at the table for once.</p></figcaption>';w.append(d,o);$('talk').append(w)}
+if(i===5){const d=document.createElement('div');d.className='paper';const f=k.p?k:K[0];['Hi there,',k.p?`Last night you told us: “${mine}.” ${k.p}`:`Last night you told us: “${mine}.” Patty can’t fix that one, but she can take work off your plate while you do. Let’s start with invoices.`,`You saw how it works at the table. Now let’s talk about ${f.o}. We’re on for Thursday at 3:00, for 20 minutes. ${f.b}`,'P.S. Your film photo came out great. Okay if we post it? Just the photo, and your pickle stays between us.','Daniyah'].forEach(t=>{const p=document.createElement('p');p.textContent=t;d.append(p)});const w=document.createElement('div');w.className='pair';const o=document.createElement('figure');o.className='post';o.innerHTML='<img src="img/film.jpg" alt="Film photo of a counter covered in food" width="1100" height="729"><figcaption><b>Pickle Party, on film</b><p>The people behind New York’s restaurants, at the table for once.</p></figcaption>';w.append(d,o);$('talk').append(w)}
 $('back').hidden=i===0;$('next').textContent=['Send my RSVP','Sit down for dinner','See the demo','Have dessert','Head home','Start over'][i];if(f)$('ttl').focus({preventScroll:true})}
 T.forEach((t,n)=>{const l=document.createElement('li'),b=document.createElement('button');b.textContent=t[0];b.onclick=()=>show(n);l.append(b);$('steps').append(l)});
 ['I order by gut, then throw food out','Tuesdays are overstaffed','My head chef just quit'].forEach(t=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{$('q').value=t;$('q').focus()};$('chips').append(b)});
